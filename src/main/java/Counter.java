@@ -1,3 +1,4 @@
+//berhasil 1
 public class Counter {
 
 	private int count;
