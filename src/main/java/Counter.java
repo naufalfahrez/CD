@@ -1,3 +1,4 @@
+//berhasil update versi beda
 public class Counter {
 
 	private int count;
